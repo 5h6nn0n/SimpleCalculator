@@ -9,7 +9,7 @@ This Android app uses Java to support simple calculations for addition, subtract
 </td>
   
 <td>
-  <img width="210" height="400" alt="addition" src="https://github.com/user-attachments/assets/e32d098a-2416-4f27-9a5c-c32790bda3f9" />
+  <img width="210" height="410" alt="addition" src="https://github.com/user-attachments/assets/e32d098a-2416-4f27-9a5c-c32790bda3f9" />
  
   <sub>Addition</sub>
 </td>
@@ -27,7 +27,7 @@ This Android app uses Java to support simple calculations for addition, subtract
 </td>
 
 <td>
-  <img width="210" height="400" alt="division" src="https://github.com/user-attachments/assets/c63eaaff-74e7-47d2-ad54-afad63237119" />
+  <img width="210" height="420" alt="division" src="https://github.com/user-attachments/assets/c63eaaff-74e7-47d2-ad54-afad63237119" />
   
   <sub>Division</sub>
 </td>
