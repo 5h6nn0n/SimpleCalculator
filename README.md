@@ -21,7 +21,7 @@ This Android app uses Java to support simple calculations for addition, subtract
 </td>
 
 <td>
-  <img width="210" height="400" alt="multiplication" src="https://github.com/user-attachments/assets/55027cc4-8779-4f09-946b-56908d451cff" />
+  <img width="210" height="390" alt="multiplication" src="https://github.com/user-attachments/assets/55027cc4-8779-4f09-946b-56908d451cff" />
 
   <sub>Multiplication</sub>
 </td>
