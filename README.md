@@ -14,7 +14,7 @@ Each of the 5 possible screens are pictured in the table below:
   <td>
   <img width="210" height="400" alt="homescreen" src="https://github.com/user-attachments/assets/c20db672-28ae-44f1-968d-c977a687c2a2" />
  
-  <sub>Homescreen or when `CLEAR`</sub>
+  <sub>Homescreen or `CLEAR`</sub>
 </td>
   
 <td>
